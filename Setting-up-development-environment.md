@@ -12,9 +12,14 @@ First, install Homebrew
 ```
 Then run `brew update` to make sure Homebrew is up to date.
 
-Next install node
+Next, install node
 ```shell
 brew install node
+```
+
+Check node version
+```shell
+node --version
 ```
 
 ##### References
