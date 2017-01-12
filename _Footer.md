@@ -1,1 +1,1 @@
-| [LinkedIn](https://www.linkedin.com/in/sandeepmanne) | [Twitter](https://twitter.com/sandeepmanne) | [Facebook](https://www.facebook.com/sandeepmanne) | 
+Contact me @ | [LinkedIn](https://www.linkedin.com/in/sandeepmanne) | [Twitter](https://twitter.com/sandeepmanne) | [Facebook](https://www.facebook.com/sandeepmanne) | 
