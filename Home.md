@@ -2,7 +2,7 @@ Welcome to the react-tutorial, here I am planning to write my experience of work
 
 I will divide this into multiple sections.
 
-1. Setting up your development environment.
+1. [Setting up your development environment.](https://github.com/smanne/react-tutorial/wiki/Setting-up-development-environment)
 2. Developing HelloWorld using react js.
 3. Deploying your react js application.
 4. Creating a single page application.
