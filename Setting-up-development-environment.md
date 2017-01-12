@@ -5,7 +5,7 @@ For Linux also more or less same instructions will apply, I will try to cover Li
 ## Installing node
 The first thing we need to do, when we are starting React js development is installing Nodejs. There are multiple ways to install node js in mac. I prefer using [Homebrew](http://brew.sh/)<sup>1</sup> as it is the easiest way to install & also to uninstall 😄.
 
-#### Using Homebrew method [(?)](https://en.wikipedia.org/wiki/Homebrew_(package_management_software))
+#### Using Homebrew method
 First, install Homebrew 
 ```shell
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
